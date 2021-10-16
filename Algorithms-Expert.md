@@ -1,10 +1,10 @@
-# Algorithms Expert
-## Design Fundamentals 
+# Design Fundamentals 
 * Foundational System Design Knowledge. 
 * Key Characteristics of Systems. 
 * Key Components. 
 * Existing Tech to build the System. 
-## Client-Server Model
+
+# Client-Server Model
 * **Client** Request Data or service from the Server
 * **Server** provides or processes requests from clients.
 * **IP Address** is the address of each machine connected to the public internet.
@@ -16,6 +16,9 @@
   * Usually 0-1023 are reserved for system ports.
   * 22: Secure Shell, 53: DNS lookup, 80: HTTP. 443: HTTPS
 * **Domain Name System** handles entities and protocols involved in the translation from domain names to IP Addresses.  
+
+# Network Protocols
+
 
 
 
