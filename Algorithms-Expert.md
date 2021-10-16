@@ -35,6 +35,9 @@
 * **IP Packet** is the carrier of data over the network with a header (IP/TCP/HTTP) and a payload 
 
 # Storage
+  * **Databases**
+  * **Disk** Persistent Hard Disk Drive and Solid State Drive
+  * **Memory** Non Persistent Random Access Memory
 
 
  
