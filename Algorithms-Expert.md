@@ -63,6 +63,17 @@
 * **Nginx "Engine X"** is a very popular webserver that's often used as a reverse proxy and load balancer. 
 
 # Load Balancers
+* **Load Balancers** is a type of reverse proxy that distributes traffic across servers. 
+* **Server Selection Strategy** defines a strategy for the distribution of traffic. 
+  * Round Robbin
+  * Weighted Round Robbin
+  * Random Selection
+  * IP Based
+  * Path or Service Based
+* **Hot Spot** when some servers receive a lot more traffic than others. 
+
+
+ 
 
 
 
