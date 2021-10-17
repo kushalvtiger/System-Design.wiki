@@ -37,7 +37,28 @@
 # Storage
   * **Databases**
   * **Disk** Persistent Hard Disk Drive and Solid State Drive
-  * **Memory** Non Persistent Random Access Memory
+  * **Memory** Non-Persistent Random Access Memory
+
+# Latency and Throughput
+* **Latency** is the time it takes for a certain operation to complete in a system.
+  * Reading, Transfer, Round Trip from Network, RAM, SSD, HDD, etc.
+* **Thouughput** is a number of operations that a system can handle in a unit of time. For example requests per second. 
+
+# Availability
+* **Nines** is a measure of system/service being up at any point in time. Typically 5 Nines (less than 5.3 Mins in a year) is considered the gold standard and highly available. 
+* **Redundancy** is a process of replicating a system/service to make it more reliable. 
+* **Service Level Agreement / Service Level Objective** Bunch of SLOs constitute an SLA and guarantees availability among other things.  
+
+# Caching
+* **Cache** is storage for faster retrieval of data and is generally used to avoid network/processing time. 
+  * Cache becomes **stale** when not in sync with the source of truth or updated systems.
+  * Cache **Hit** is when requested data is found. 
+  * Cache **Miss** is when requested data is not found. 
+* **Cache Eviction Policy** determines how data is removed from the cache. Examples: Least Recently User, First in First Out, Least Frequently Used, etc. 
+* ** Content Delivery Network** is a service that acts as a cache for servers across the world to decrease the latency of service in specific regions.      
+
+
+
 
 
  
