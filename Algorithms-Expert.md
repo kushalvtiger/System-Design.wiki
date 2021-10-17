@@ -55,7 +55,14 @@
   * Cache **Hit** is when requested data is found. 
   * Cache **Miss** is when requested data is not found. 
 * **Cache Eviction Policy** determines how data is removed from the cache. Examples: Least Recently User, First in First Out, Least Frequently Used, etc. 
-* **Content Delivery Network** is a service that acts as a cache for servers across the world to decrease the latency of service in specific regions.      
+* **Content Delivery Network** is a service that acts as a cache for servers across the world to decrease the latency of service in specific regions. 
+
+# Proxies
+* **Forward Proxies** acts on behalf of clients and sits between a client and server to mask client information.      
+* **Reverse Proxies** acts on behalf of servers and sits between a client and server for filtering, logging, caching, load balancing, etc. 
+* **Nginx "Engine X"** is a very popular webserver that's often used as a reverse proxy and load balancer. 
+
+# Load Balancers
 
 
 
