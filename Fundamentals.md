@@ -72,6 +72,13 @@
   * Path or Service Based
 * **Hot Spot** when some servers receive a lot more traffic than others. 
 
+# Hashing
+* **Consistent Hashing** minimizes the number of keys that need to be remapped when a hash table gets resized. 
+* **Rendezvous Hashing** is the highest random weight that uses ranks/weights to allow minimal redistribution of mappings. 
+* **Secure Hash Algorithms** are a collection of standard cryptographic hash functions used in the industry. 
+
+
+
 
  
 
