@@ -1,4 +1,4 @@
 Welcome to Kushalvtiger's System-Design wiki!
 
-# List of System Design Notes and Material from different sources. 
+# System Design 
 ## [Fundamentals](https://github.com/kushalvtiger/System-Design/wiki/Fundamentals)
