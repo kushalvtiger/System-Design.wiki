@@ -77,6 +77,20 @@
 * **Rendezvous Hashing** is the highest random weight that uses ranks/weights to allow minimal redistribution of mappings. 
 * **Secure Hash Algorithms** are a collection of standard cryptographic hash functions used in the industry. 
 
+# Databases
+* **Relational Database**  is a type of structured database in which data is stored in a schema/format and often supports SQL. 
+* ** Non-Relational Database** is free of tabular structure and often referred to as NoSQL databases. 
+* **Structured Query Language** is a querying language used for relational databases. There are many derivatives of this language. And any database that supports SQL is called an SQL database vs a NoSQL database. 
+* **ACID Transaction**
+  * Atomicity: There is no intermediate state, either all or none. 
+  * Consistency: A transaction will not bring a database into an invalid state after commit or rollback. 
+  * Isolation: Concurrent execution has the same effect as sequential execution.
+  * Durability: all committed transactions are persistant.   
+* **Database Index** is an auxiliary data structure that allows the database to perform certain quires much faster. Often used to increase read times with a slight hit on write times. 
+* **Eventual Consistency** A consistency model where reads might return a view of a stale state that guarantees a final state within a period of time.
+
+
+
 
 
 
