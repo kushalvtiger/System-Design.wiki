@@ -19,7 +19,7 @@
 
 # Network Protocols
 * **Internet Protocol** outlines almost all communication over the internet. Other protocols like TCP, UDP, and HTTP are built on top of IP. 
-* **Transmission Control Protocol** allows reliable data delivery over a public network by creating a connection through a handshake and streams data through an open connection. Used FTP, SMTP, HTTP, etc.  
+* **Transmission Control Protocol** allows reliable data delivery over a public network by creating a connection through a handshake and streaming data through an open connection. Used FTP, SMTP, HTTP, etc.  
 * **User Datagram Protocol** allows the lightweight connectionless transfer of packets. Used in TFTP, SNMP, DNS, etc.  
 * **Hyper Test Transfer Protocol** is implemented on top of TCP/IP for a request-response communication.   
   * Request Schema 
@@ -101,9 +101,19 @@
 * **Replication** is the act of duplicating the data from one database server to another and can be done synchronously and asynchronously. 
 * **Sharding** or **Data Partitioning** is an act of splitting a database into multiple shards to reduce latency and increase throughput. Splitting can be done based on many factors. 
 
-# Leader Election 
-* The process by which nodes in a cluster elect a leader for the primary operation without duplication. All the nodes know who the leader is and can elect a new one if the leader dies. Examples [etcd](https://etcd.io/) and [ZooKeeper](https://zookeeper.apache.org/). 
-* Algorithms that have multiple entities to agree on a single value. Popular ones are Paxos and Raft. 
+# Special Concepts
+* **Configuration** is a set of parameters that are required by the system that can be edited outside of code. 
+* **Polling** is an act of fetching a piece of data usually at regular time intervals.
+* **Streaming** is an act of continuous feed of information between two machines through an open connection. 
+* **Logging** is an act of collecting useful information about events in the system.
+* **Monitoring** is a process of providing visibility to key metrics that helps in understanding the health of the system. 
+* **Alerts** is a process where the concerned person gets notified when something of interest happens on the system. 
+
+
+* **Leader Election** The process by which nodes in a cluster elect a leader for the primary operation without duplication. All the nodes know who the leader is and can elect a new one if the leader dies. Examples [etcd](https://etcd.io/) and [ZooKeeper](https://zookeeper.apache.org/). 
+  * Algorithms that have multiple entities to agree on a single value. Popular ones are Paxos and Raft. 
+* **Peer to Peer Networks** are a collection of machines (peers) that divide a workload between themselves to complete it faster than would have otherwise taken longer using gossip/distributed hashing table protocol. 
+* **Rate Limiting**  
 
   
 
