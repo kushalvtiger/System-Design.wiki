@@ -85,9 +85,30 @@
   * Atomicity: There is no intermediate state, either all or none. 
   * Consistency: A transaction will not bring a database into an invalid state after commit or rollback. 
   * Isolation: Concurrent execution has the same effect as sequential execution.
-  * Durability: all committed transactions are persistant.   
+  * Durability: all committed transactions are persistent.   
 * **Database Index** is an auxiliary data structure that allows the database to perform certain quires much faster. Often used to increase read times with a slight hit on write times. 
 * **Eventual Consistency** A consistency model where reads might return a view of a stale state that guarantees a final state within a period of time.
+* **Key-Value Store** is a flexible NoSQL database that's often used for caching and Dynamic configuration. 
+  * [etcd](https://etcd.io/) Consistent and highly available often used in leader election. 
+  * [Redis](https://redis.io/) is an in-memory store for faster access, often used in implementing rate limiting. 
+  * [ZooKeeper](https://zookeeper.apache.org/) is a strongly consistent highly available key-value store. 
+
+# Storage Paradigms 
+* **Blob Storage** Widely used kind of storage and data is stored and retrieved as blobs (large unstructured data). Examples [GCS](https://cloud.google.com/storage) and [S3](https://aws.amazon.com/s3/).
+* **Time Series DataBase** is a special kind of database optimized for storing, monitoring, and analyzing time-indexed data. Examples [InfluxDB](https://www.influxdata.com/), [Prometheus](https://prometheus.io/), and Graphite.
+* **Graph Database** have data points with explicit relationships that take advantage of the underlying graph structure. Example: [Neo4j](https://neo4j.com/) with Cypher as Graph Query Language is simple compared to complicated SQL queries to achieve the same results.  
+* **Spatial Database** is optimized for storing and querying spatial data like locations on the map. They rely on spatial indexes like quadtrees to quickly perform spatial queries O(n) = log 4 (N). 
+* **Replication** is the act of duplicating the data from one database server to another and can be done synchronously and asynchronously. 
+* **Sharding** or **Data Partitioning** is an act of splitting a database into multiple shards to reduce latency and increase throughput. Splitting can be done based on many factors. 
+
+# Leader Election 
+* The process by which nodes in a cluster elect a leader for the primary operation without duplication. All the nodes know who the leader is and can elect a new one if the leader dies. Examples [etcd](https://etcd.io/) and [ZooKeeper](https://zookeeper.apache.org/). 
+* Algorithms that have multiple entities to agree on a single value. Popular ones are Paxos and Raft. 
+
+  
+
+
+
 
 
 
