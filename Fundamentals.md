@@ -113,7 +113,10 @@
 * **Leader Election** The process by which nodes in a cluster elect a leader for the primary operation without duplication. All the nodes know who the leader is and can elect a new one if the leader dies. Examples [etcd](https://etcd.io/) and [ZooKeeper](https://zookeeper.apache.org/). 
   * Algorithms that have multiple entities to agree on a single value. Popular ones are Paxos and Raft. 
 * **Peer to Peer Networks** are a collection of machines (peers) that divide a workload between themselves to complete it faster than would have otherwise taken longer using gossip/distributed hashing table protocol. 
-* **Rate Limiting**  
+* **Rate Limiting** Is the act of limiting the number of requests sent to or from the system. 
+  * DoS is a Denial of Service Attack that spams the server with requests that can bring down the system.
+  * DDoS is short for Distributed DoS where flooding comes from different sources. 
+  * [Redis](https://redis.io/) is an in-memory key-value store that is often used for rate limiting.  
 
   
 
