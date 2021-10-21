@@ -101,6 +101,21 @@
 * **Replication** is the act of duplicating the data from one database server to another and can be done synchronously and asynchronously. 
 * **Sharding** or **Data Partitioning** is an act of splitting a database into multiple shards to reduce latency and increase throughput. Splitting can be done based on many factors. 
 
+# Security
+* **Man in the Middle** attack is when the attacker intercepts a line of communication that is thought to be private between two parties. 
+* **Encryption**
+  * Symmetric Encryption is when a single key is used to both encrypt and decrypt the data and usually is part of Advanced Encryption Standards(AES).
+  * Asymmetric Encryption, also known as public-key encryption relies on a public and a private key to encrypt and decrypt the data. 
+* HTTPS (Secure) is an extension of HTTP that's used for secure communication, usually uses TLS and SSL Certificate for the purpose.  
+  * Transport Layer Security is a security protocol over which HTTP runs in order to achieve secure communication online. Built on top of TCP. 
+  * A digital certificate granted to a server by a certificate authority to confirm the server's authority and exchanged to establish a session through a TLS handshake.  
+* TLS Handshake
+  * Step 1: Client Request
+  * Step 2: Server Response + SSL Certificate + Public Key
+  * Step 3: Client Verifies SLL Certificate from Certificate Agency 
+  * Step 4: Clint Responds with Premaster secret
+  * Step 5: Both client and Server use Request + Response + premaster secret to generate symmetric encryption session keys for communication. 
+  
 # Special Concepts
 * **Configuration** is a set of parameters that are required by the system that can be edited outside of code. 
 * **Polling** is an act of fetching a piece of data usually at regular time intervals.
@@ -108,8 +123,6 @@
 * **Logging** is an act of collecting useful information about events in the system.
 * **Monitoring** is a process of providing visibility to key metrics that helps in understanding the health of the system. 
 * **Alerts** is a process where the concerned person gets notified when something of interest happens on the system. 
-
-
 * **Leader Election** The process by which nodes in a cluster elect a leader for the primary operation without duplication. All the nodes know who the leader is and can elect a new one if the leader dies. Examples [etcd](https://etcd.io/) and [ZooKeeper](https://zookeeper.apache.org/). 
   * Algorithms that have multiple entities to agree on a single value. Popular ones are Paxos and Raft. 
 * **Peer to Peer Networks** are a collection of machines (peers) that divide a workload between themselves to complete it faster than would have otherwise taken longer using gossip/distributed hashing table protocol. 
@@ -117,6 +130,7 @@
   * DoS is a Denial of Service Attack that spams the server with requests that can bring down the system.
   * DDoS is short for Distributed DoS where flooding comes from different sources. 
   * [Redis](https://redis.io/) is an in-memory key-value store that is often used for rate limiting.  
+
 
   
 
